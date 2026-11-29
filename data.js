@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1104
+// Total incidents: 1105
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,19 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-C406A27A",
+    "date": "2026-11-28T00:00:00+00:00",
+    "county": "Unknown",
+    "location": "",
+    "description": "Garda\u00ed monitor tensions after teenager\u2019s fatal stabbing and Mayfield disorder - Irish Examiner",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUUlJYWhNakFmZzhlSTdhR3l6NU1lcXJxRXZ2bU9oRnFxMWMtekN1VGt3Q3NOMEdLYmFpMUc3M1pzdUhGWFYxaGtfaWYyandkNDNoU0huUkQ4cUMwODJscmJKNkQ1ZVdqcWxHemZNUU0?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-11-29T15:03:26.416302+00:00"
+  },
   {
     "id": "INC-4FDF9382",
     "date": "2026-11-27T10:20:09+00:00",
