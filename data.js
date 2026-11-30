@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1105
+// Total incidents: 1107
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,32 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-20A553DB",
+    "date": "2026-11-30T11:12:16+00:00",
+    "county": "Dublin",
+    "location": "",
+    "description": "Teen seriously injured after late night stabbing attack on Dublin's O'Connell Street - Irish Mirror",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM19rSE1NVDFlNVB6RXhQYUxIemtQV1AwRHlWdHNlcEhybFBPNDZuVzVtQkk2SnZqSzZkMW0zZG8wSlUxZ3ZzYjBCU0t2anBzUGh6Rmw2Q0lXZkg0eTMyang2VmhMS0RlTVdEN1NYdU12Z1JkRGsxVVcwTjFxZTFkUnBSZG92REFCblRtNjZLZzROWGNVTGc?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-11-30T18:22:46.039090+00:00"
+  },
+  {
+    "id": "INC-B41122E3",
+    "date": "2026-11-29T15:00:00+00:00",
+    "county": "Antrim",
+    "location": "",
+    "description": "Paedophile who sexually assaulted schoolgirl while on bail for stabbing animal to death is on run from Travellers over stolen horses - Belfast Telegraph",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQWUhOc0EwZ1VTc3lITV96WGRXWnpZZWtUdTN5X280bi12VEpoYUdNWTJKbVlmTkFSYmVXanhqaDJvVmJvNjVYbS0tdTBqQ0Rqb2x0d1ZCcXdtMWJMZDBpYVR6d0pFMF8wUHhMVm5RbG9MMWJrWWh4VG9OMEZ6YVZvTmt6WVVZTGVrTDFONGFKckM0LUtsRlFvc0JRQWtTTmUwOVZKVFczRzY2aWZZRTdBQ0p3QUpvcmNfc0JxeVltWjl4YnhZai1DTl9zeV9FRHR5RXJaRzNFbE9WRkJuWGtaMEZueV9iQVBjeUVTbFJ3Y2VJRGVtTWpqb3Q0NGI5eG9qSXF2bDdzeVlqSkNfN3NUb3ExLUotNjJtekdlVzEtWlM?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-11-30T18:22:42.815569+00:00"
+  },
   {
     "id": "INC-C406A27A",
     "date": "2026-11-28T00:00:00+00:00",
