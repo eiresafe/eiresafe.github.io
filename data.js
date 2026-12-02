@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1107
+// Total incidents: 1108
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,19 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-0DCF100A",
+    "date": "2026-12-01T10:42:00+00:00",
+    "county": "Dublin",
+    "location": "",
+    "description": "Man hospitalised after rush-hour stabbing on busy Dublin street - The Journal",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORWkwRWVSQmhPUHdYV2xTU0dQNFZTYVpLQUVzQU9kQUJRbzlpZ3VmT1hWQjlhVjBmRk5ZR1pXZXRla2NudVpZbUE5M2pjVEJhMnNCdV9RWjJxUy1kcDFodUxEMHZGNTJOSXdCZzF3anBzbk9tTmFpVWZUaGJ4NE9xaTRR?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-02T01:13:12.165403+00:00"
+  },
   {
     "id": "INC-20A553DB",
     "date": "2026-11-30T11:12:16+00:00",
