@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1108
+// Total incidents: 1114
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,84 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-F982B795",
+    "date": "2026-12-02T22:16:22+00:00",
+    "county": "Limerick",
+    "location": "County",
+    "description": "Limerick stabbing suspect found dead - RTE.ie",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1VqQnFxb21CenVPRXYtVnBpY0xSOEdzR2VXbkdza0JnZDVWLU5EVEhqaEx6VmJ4ZVg0V2FsZzBnMmYzVVg0X3QwV0l2WXhhS0owRVItd2I2TjRSdEc3QW9XRlZSSDN6aFF1clpWdUxLb29wQkhITXlSTG44NzNjbg?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-03T06:14:24.184602+00:00"
+  },
+  {
+    "id": "INC-A766815D",
+    "date": "2026-12-02T17:07:09+00:00",
+    "county": "Limerick",
+    "location": "",
+    "description": "Woman, 40s, seriously injured in Limerick stabbing as suspect flees on e-bike - JOE.ie",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdDRrYUo1NVFXemFzTF8yRDlKeEFaZXdLd25FRVBjajE2TUhuT2IyQVZwbGhVX3pnbzBoX0ViQ0tWOTNKUV9zcnI3dUZEcHdUX0g2ZXJld3VzUUx6R0VGeUdjblNPTXpxVGtrTjRpaklTZ3ZzTDc4VEduQ1JuZWxTWXhiSDZzXzdJRTVac3NhQUVWaXItRDFRdzFKd2NVYkExY1hvMjBlRjVpZw?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-03T06:14:24.185361+00:00"
+  },
+  {
+    "id": "INC-16A6B86F",
+    "date": "2026-12-02T15:47:07+00:00",
+    "county": "Limerick",
+    "location": "",
+    "description": "Woman, 40s, stabbed in Limerick car park as male suspect 'flees scene on e-bike' - The Irish Sun",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mUDFCalVERTFZQXhsX25mYTJuVGxKN19GNnByS25ITnBVRVBlZDk3MFFOOWEydkQyVWt4Mzd5Z095dUtMRk9QOHBlcFhvNmp3RENfeEJ3ZmlpWEpJTVc3cEhoRnRQaV81QmdRRVhNd2lyWEZWbzRN?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-03T06:14:30.593259+00:00"
+  },
+  {
+    "id": "INC-D297FA94",
+    "date": "2026-12-02T13:17:26+00:00",
+    "county": "Limerick",
+    "location": "",
+    "description": "Woman stabbed in Limerick car park taken to hospital with chest wounds - The Irish Times",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2VMaWxQNUVWckVnYnlGYzJ4M1U3bjhDcGlYLXB6dFVoX2hyMXB3OFN2SXdNaHhEdGxhRXFOZmNTSUhEOEVOZ3ZRbmVJbWc5VzRMa0dwYzFOd2o2WmFFc3djMVphbUQ0Z3N0NFJfQUdWZUxtVWRxWGd4ODJKWlhEZl9sNnBJbTlwWC0yVWV6ZHRyRjh2VHBraFRJUi16RWJyaFppWFJBU2F3MXg5R3g0WHRIUnktbmNJdTlB?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-03T06:14:11.270606+00:00"
+  },
+  {
+    "id": "INC-9199DEB1",
+    "date": "2026-12-02T12:49:26+00:00",
+    "county": "Limerick",
+    "location": "",
+    "description": "Garda\u00ed investigating after woman injured in knife attack County Limerick - Limerick Post",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkJjUXJzQW9pLVVQVTVVelFSSXY4ODFUVXR6YmY1VUtFbVhzYnVSejRod00zQ0Q1MElVMTF6bVFsNmRPUFllTWw0eVpjY0VVd3FCOEpLNGNXSkdGY2FYWG5mRzc1QjJMdEplZEFFa3Nud20yMHBkMkJMMXRmZTB2TWRFd01ocENiQkdUVHNvcDgtYUtTMGhBZUs2UmNTMU1tN1dxUENWNDhWREgtUlpDZmpn?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-03T06:14:24.185052+00:00"
+  },
+  {
+    "id": "INC-EF2BDDCF",
+    "date": "2026-12-02T11:46:00+00:00",
+    "county": "Limerick",
+    "location": "",
+    "description": "Woman in critical condition after being stabbed in chest in Co Limerick - Irish Examiner",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nZEozSDFabGNNdm41bk82dGxVMHlUeVFpZ3Q5dVVqVmpmdDVIWDZXTmNzVGVKZnh2Zm1MSVpGOXBlWWV4bzh3a2xaZVZrSUQ0QW1pUzkwc29xNXg0QTRfVjN5alEwRWpXaFFoalhB?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-03T06:14:29.047196+00:00"
+  },
   {
     "id": "INC-0DCF100A",
     "date": "2026-12-01T10:42:00+00:00",
