@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1114
+// Total incidents: 1124
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,71 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-0642D2B5",
+    "date": "2026-12-04T12:28:00+00:00",
+    "county": "Limerick",
+    "location": "",
+    "description": "Limerick mum seriously injured in stabbing named locally as neighbours rally round - Sunday World",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOangtdHpsOUdBVHpueGU1RlZEMDl0UU1OSnRMMVVsa1NncVpRNk92Yk8wdmRYdGVoRlZ4aHpLVlFob0Jma0Y5N1piWFdLUVFGODVqNWU3b0ZmNmdhSklOUlBubE9vTklqQjJjeXpRemlGR3hISGdZTWtpZ2xoY3cyVEc3LVdpLVZoU0pqMmtiVGx5czhQWEJJaTFNbnNYdjJnclhBMnRzektOSHZQSkdBaVNzdUFHS3Y3dVV4RDB1Y2MyQUNXS3ZicnBVTmk2VWs?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-04T14:19:37.230482+00:00"
+  },
+  {
+    "id": "INC-66CF9C7E",
+    "date": "2026-12-04T10:15:00+00:00",
+    "county": "Limerick",
+    "location": "",
+    "description": "Tens of thousands raised for victim of County Limerick stabbing in less than a day - Limerick Leader",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOW9uVEQwMVIyeVpXeWNLb0w2V0UtVDZFakc1ZG5DV0JCdzBaRXdBMnlJOEhCRnNOLXVzUHlRbDJST3J3RHhTTWRYSUUxRndPNk9qZjFSa3h0M3lCM1FHcThCc1NvSXhvRXdrNi0yM20xQlRvcVpRM1FWNVNYUHhzTjV4YTd0dDVneU9sR09hOElvbVNrdDFsbEl3M2dWZU82a1BoNHBuV3hVbTd5a1R4Z1ZoRC11NlphUEhEUmE4aEptVHM?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-04T14:19:37.215339+00:00"
+  },
+  {
+    "id": "INC-F4BE335F",
+    "date": "2026-12-03T15:14:00+00:00",
+    "county": "Limerick",
+    "location": "Limerick praised -",
+    "description": "\u2018Heroes\u2019: Two men who intervened during stabbing of mum in Limerick praised - Limerick Leader",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTDRGUnNvcm1FQXVJN1JQVUNmY3lIY3VkR1ZOemZpSmxrMWpuTW1ES0pUcTh3UGVidUpNWUlHN3N0aGJuSHFYYXRINFhHMEFsTHl6dFladXJzaGhIV2U1UW9vc3lSdmJlYTVGWWNHNW5pRTZ0aGNYQnBVMEdmTk4wNzFXYTZ4ODdKQkxBcVc3YWd1a08ybWFtV0wxY0RkYm1NY2dOckNBS052dGVoUWMyTXlvd3lkbWNMbnB6Tnk3bmwwYlM3U1Nz?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-04T14:19:37.216711+00:00"
+  },
+  {
+    "id": "INC-0C18E5D0",
+    "date": "2026-12-03T10:37:06+00:00",
+    "county": "Limerick",
+    "location": "",
+    "description": "Man Found Dead Following Serious Stabbing of Woman in Limerick - Ireland's Classic Hits Radio",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS1oyenVrU3NYQmcwNF9KQTF2VUZhWDNqWVBPSVpwN1N4OTZzNnlVandMa3dLbnJ0TGx1aVFGMTA4QmEwaEhPUGRDWEc1SlFPaGoxeXJSYUxfRncyd29Ba2owcEJwRXZSNTJ2SXlvcFVfMlhTaFFBX242bzB2bWhQMkt0VnNZTFpJa2dMTkYzQ1B1THB0VXNQRkZnSU1nSG9KVnZMQ0phZWdLNWl1VGc?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-04T14:19:20.397459+00:00"
+  },
+  {
+    "id": "INC-3AC663D6",
+    "date": "2026-12-03T09:10:35+00:00",
+    "county": "Cork",
+    "location": "",
+    "description": "Gardai call off search for stab attack suspect as man found dead on Limerick Greenway - Cork Beo",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVUJkOW8xYXJ2NlZoSVp4eXdjd1BJaEpIUms3Z1puVkRCb2YzSkRONmd5c2tSUHBfZUZYY0tzY2M2U2g1OG9nU2dHRl9OaGM0TzI1LXZzajd5NHV1RWR6MnZuSVhSeFhlcEdMZXVzX2hiUV9JSjVBRzJZb2tmV3V6bnhFUEk?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-04T14:19:33.972896+00:00"
+  },
   {
     "id": "INC-F982B795",
     "date": "2026-12-02T22:16:22+00:00",
@@ -22,6 +87,32 @@ export const mockIncidents = [
     },
     "status": "Media Reported",
     "addedAt": "2026-12-03T06:14:24.184602+00:00"
+  },
+  {
+    "id": "INC-F57B57DC",
+    "date": "2026-12-02T21:17:29+00:00",
+    "county": "Limerick",
+    "location": "",
+    "description": "'Person of interest' in Limerick car park stabbing found dead as gardai give update on probe & suspect 'lying in wait' - The Irish Sun",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQlZ3OV9BZXVCaFNaVEkxYW1ObW9pNkxJX2pSaHYyYWl2cjFIR0lZX25SbE1qODlWd0F2Y2ZicVdOYVgydHVRMkpfOVIxcmxwejVZa1FlOXZ4eENXUXM5NkhpblRiSVpSSTRISnRaVkFWb2ZQOFVNNXczYjdLdTFNVUZJeFV3RG53ZTJkSi1KRElOYWl3T3J6dlFENA?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-04T14:19:37.230799+00:00"
+  },
+  {
+    "id": "INC-22ED6A6B",
+    "date": "2026-12-02T20:16:00+00:00",
+    "county": "Limerick",
+    "location": "",
+    "description": "Major update in Limerick garda manhunt following stabbing - Limerick Leader",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm5fWGRmT2hjZEktajdSNm02X2Rhc0J6anVMLUwwczNjR3JwTVBKNnZLbXp6UXNmZkV3RTJ1MnZ1bzNaVjZMOVRxTlFna08wenBLVXdDU2FFUW9WX1pzckNoQWM1eEtOdHloanQ4MVNxZzdCakUyUU4zQTFza3R3Q1VpckZHQk9GN210aHFjeG93Vmx2Q3BqcnNyN283VU9WS1dzemEwQnRCTGVteWJGVjZrOA?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-04T14:19:37.219661+00:00"
   },
   {
     "id": "INC-A766815D",
@@ -50,6 +141,32 @@ export const mockIncidents = [
     "addedAt": "2026-12-03T06:14:30.593259+00:00"
   },
   {
+    "id": "INC-AEDAD726",
+    "date": "2026-12-02T14:46:00+00:00",
+    "county": "Limerick",
+    "location": "Limerick stabbing -",
+    "description": "LIVE: Manhunt under way for suspect in Limerick stabbing - Limerick Leader",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWxuZGd2WEUwWHB2QVlyOHdSRm1zOXVNaVR4VmVvX1JCMHR2NGgtRlMtUkh0YXZfMXVuTUZ6TENUenpyZzFrUHpVUFRpNFlYekwxWGRhekNBWXlVb1pETFNid2dsN21WUkFRQ0p2UWw0a0YxZ2FQbDdBWVU3Rk5zNV9uZ3FZQ3VzT3lWYVgyYTVCYlN4OXNFS3pwNk9ROWNhLXpGRmpBWmxNbHlTTzM1TA?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-04T14:19:37.217011+00:00"
+  },
+  {
+    "id": "INC-48D5C143",
+    "date": "2026-12-02T14:01:00+00:00",
+    "county": "Limerick",
+    "location": "",
+    "description": "Limerick community in shock after stabbing of \u2018lovely\u2019 young mother - Limerick Leader",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUzFCR05xMTNNR3AtNGhTdDdoM1NxNlFyV24tVjBJZlQ2Q1REMjhUUk5SMG5vU1BvVlNhQVloZi1LM1RsWnlGVTBNd3dFUzVpYmR6dUhlXzFkejdXYWN3WGlPUm91QmsxY1ItN1N1YTRmdF9ldnNuaEdwRWd3ald6ay1KazBVQl9rdEo3THZSYURRc3VSejlVc1A4RXFheXpUa3R0WmtWTGw5bWxlVjZfV0Rwanc5NWVkbGc4VHZ3?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-04T14:19:37.217315+00:00"
+  },
+  {
     "id": "INC-D297FA94",
     "date": "2026-12-02T13:17:26+00:00",
     "county": "Limerick",
@@ -74,6 +191,19 @@ export const mockIncidents = [
     },
     "status": "Media Reported",
     "addedAt": "2026-12-03T06:14:24.185052+00:00"
+  },
+  {
+    "id": "INC-7F773494",
+    "date": "2026-12-02T12:12:00+00:00",
+    "county": "Limerick",
+    "location": "County",
+    "description": "LIVE: Woman \u2018critical\u2019 after stabbing in County Limerick town - Ireland Live News",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM1pXV0twcXZPSVFBdExfamlzcHVsbnppNGhNa0xLeVZ2bTdlVFNldkxCLW9oWHRUUWVxb3ptS2kxMkdjaUFES016OEI2VmJ5MTVYLXdSbkVUUGU0aXU1SEVpTlNya1VLY2VFRXJjOThadUd5NTBtTFBic1o4V294b2NGX3cxeGVzYlBPMHlRVjV2WVVmOGd0ckdzZjVyR3VOWEJMZ09JVzRRLUY1WEJGcTRybE1YeHBH?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-04T14:19:37.214903+00:00"
   },
   {
     "id": "INC-EF2BDDCF",
