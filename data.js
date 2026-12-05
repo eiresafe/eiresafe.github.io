@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1124
+// Total incidents: 1125
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,19 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-C50EAFB6",
+    "date": "2026-12-04T15:00:00+00:00",
+    "county": "Limerick",
+    "location": "",
+    "description": "Fundraiser launched for Limerick mother left in critical condition after stabbing - Irish Examiner",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByTm8xaS1EUWE4bFVKeWY2bi1vZEdGSXEwa09Gb1pBY25neGYtTThyWjVILWZ1SUUtaDRsRlhTTEV5dGNMWlY2c2tzdTRsLWNQQnpYZ01lN0toeC1keWxTbTBVdktOX2VTc0psQ1B3?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-05T15:13:08.222891+00:00"
+  },
   {
     "id": "INC-0642D2B5",
     "date": "2026-12-04T12:28:00+00:00",
