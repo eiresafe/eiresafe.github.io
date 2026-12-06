@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1125
+// Total incidents: 1127
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,32 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-210F3DA5",
+    "date": "2026-12-06T05:00:22+00:00",
+    "county": "Dublin",
+    "location": "",
+    "description": "Woman heard man shout abuse about Irish people before Dublin knife attack, court told - BreakingNews.ie",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOano4YUhUOVdFblQxcHFSOWdxVnE3d3ZhX1ZlcjY2MWVRMzhiV3lrRXNtb0dMckgwc2pqeWtkWDhWMVlLTzZYYkY2a3MtQzRXTnpGT3BSekVCTlJHMzJmMExCSWo5YzlFMnZuVDdCeXRHSUEwTGE3RWtuN2FpZl9JZ1hRcVhQWVpNaGZtQWxPX0o5T0RIVWFNQWFhX0dHUXItUE1uQndHSWx6ZlRKYXFrNzlKdzFoNHU3S1BLcnBUSV84Qzk4ZjlHWEoyYl9vUQ?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-06T15:15:11.293643+00:00"
+  },
+  {
+    "id": "INC-5F9B1EB3",
+    "date": "2026-12-05T19:33:00+00:00",
+    "county": "Dublin",
+    "location": "",
+    "description": "Radio review: Heart-breaking and life-affirming story of Dublin child stab victim - The Irish News",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcTdNLUNVXzd4ejFuWmJuRWxFcXZwLTNlY2F2aTFzdGVJVkVETzFlUERuVDFja0ZqakdCalVIMHRFQ0lMRG80ZVNqeG51NjZoeVVGeXZ6Q29JdGNQdjJmZVh5RWxaT05Oak95MHZyTE1Ybm5wREJKcVA1ajV4QkdsVEJIdDVTeXpsTFVYSFRPR0taS0FaN1liSVBib1JBSFdRVGg3Zlhzbm1aZlBiSzFZQm9ZU2NwRFZaWnFPUHlrWjhHdS05azFpUXQ1ZmFPRzZEbDhydF9Ca3pEaE1pR283dTNn?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-06T15:15:16.508658+00:00"
+  },
   {
     "id": "INC-C50EAFB6",
     "date": "2026-12-04T15:00:00+00:00",
