@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1127
+// Total incidents: 1133
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,84 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-50973245",
+    "date": "2026-12-08T16:18:37+00:00",
+    "county": "Antrim",
+    "location": "",
+    "description": "Youth guilty of Kingsbury knife attack on boys \u2018for Allah\u2019 - Belfast Telegraph",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVWR5bVAxYTRSOWR3V2g3UFMtZTNBVmVZZGhIeFRwakNxb29jT2FGekg5dVlpR1RBQ2ZUaHpON0pRaEZ3dHo1a09VR2xWOVlyREV6clNEb3R3X2xPVGh3bG9nTjk4WFFmQk82cjNOY3I4emRzelhsM3FIX0IwZXh5Z0N5dHlxeGdFVGV1TzF3X2xCdXVQd0l1b1czbHBYQU1QWkRXLW1kRUZ4WnMwWXVzS2xmY1dLSjA?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-08T17:39:59.987285+00:00"
+  },
+  {
+    "id": "INC-23CA6BAF",
+    "date": "2026-12-08T15:58:52+00:00",
+    "county": "Galway",
+    "location": "",
+    "description": "Was there a stabbing in Galway? Garda\u00ed say no one was stabbed in the Shop Street assaults - Nacionale",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeTFTV3c1OEc1aUw4Zy1JOWRrYWlETG5Pa0xZTEVBLUlBSkd1d0xHTUxhblplU3A3YVpMNlE4Z3lkUnJ1eEVycWp2NF9sMzFtdGxKU1VrT1dlRndUTXJCWlAzbzljR2ZCYVpSNnExUmF6MlRuMTRlT09LakFiSXRnWkY4X05mTF9MMnJjdk04T3g1S291Q19od2FpenBZc194cUt5Rw?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-08T17:40:05.293365+00:00"
+  },
+  {
+    "id": "INC-F30392C4",
+    "date": "2026-12-08T15:00:06+00:00",
+    "county": "Galway",
+    "location": "",
+    "description": "Six ambulances attend after major stabbing incident in Galway - Gript",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOazVKVHk5MDFNRFpCTkl0ZVpYRW1nem1UcHlubllwN1VPUTBPQ1l1bHBtTmZyS1BaZDQ4ZU5wVUphZ3NHb2VtMFBlOEJnSkJNOXpIRTF1SnVJcVNuRFBmTWJiSF9BbDh5cThLSzEyaGZ6TS1CWFpiajJFWDVVU1ZXZkFkRjQ3QQ?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-08T17:40:05.292990+00:00"
+  },
+  {
+    "id": "INC-3C0A6984",
+    "date": "2026-12-08T14:30:14+00:00",
+    "county": "Galway",
+    "location": "",
+    "description": "Garda\u00ed responding to major stabbing incident in Galway city centre - Shannonside",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeE1YdEF2aDdiUVhyVXM5akpEZzNFZ1hJeWNIVGNoay15cElDSmgxYnhfc0l5VGpSQk5jUE1Hckx3NUM1RVZVNUd5NXJoWWdBbHRMWVVGQjFuYUpXMS1DTlBXMUFyTFR0WTJNeS1QQUR2NEx0Z3VUb3BWTm9idzdXVnlzZTNOWGJXTkdjYm11WnJkZUFpenBlV1Q0WjVhN0lvTkVDS19ybXQ?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-08T17:39:53.227269+00:00"
+  },
+  {
+    "id": "INC-9F8B29EF",
+    "date": "2026-12-08T11:12:51+00:00",
+    "county": "Cork",
+    "location": "",
+    "description": "Thousands raised for 'devoted' mum of four left fighting for life after Limerick stabbing - Cork Beo",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vRUpxcVllaG5EQkM4aGNKTVdJaWdiQXBDRXd1QnBhN1hnVlFnZFVPQUJNaHp3TXpCYWU2RU95akZKT05vVTVtM3hST0Y1eHd6RE5fWXl3M1ZEdms5dFFoWEhiaDh6N2JuMmV0SGJ6bDlrTFVMQl92dFF30gF_QVVfeXFMTktzbGl6WGhHTDRjNUVGY3VIem8tdzFVUWIyellKZXJMaTBXNjFRWV9MeDJ3bDJVQTdKM3h1TF9vaklmdThjSFJfalFpOS1ldTctVDR5X1pEcTh6Wktsc0VkUlNiYk5TZFhfVFpjeXEyR1VrV3pOMlRTMld4U2I1OA?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-08T17:40:03.537339+00:00"
+  },
+  {
+    "id": "INC-0C1E2C30",
+    "date": "2026-12-07T17:00:00+00:00",
+    "county": "Unknown",
+    "location": "",
+    "description": "Local man stabbed during burglary at former hotel in Drumshanbo - Ireland Live News",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNGw1bnpPNzZfWV93ZXMzOVJndy12bnFQWTg2eElVWFRoQWdsdHNraVY5bjlzbXNSdDlmYnpwa3JCSGtvVWpjUU05Qy1ac0ZpZ0lDbWd5a2dTbUFzQmx3RTBtQlNRT2NmOXdscjJvS3FIVkV2MEU2YUlGQTRRcWJmRUhnYXpkWlJTZ3J1aXZiNU1IeGRQT1VtYVlKUV9xSXcxV3BGVThwcUh2U3VMblpTUjZPdGR6eEVOVEJVdWxoQ0Q?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-08T17:40:12.300172+00:00"
+  },
   {
     "id": "INC-210F3DA5",
     "date": "2026-12-06T05:00:22+00:00",
