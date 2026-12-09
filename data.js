@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1133
+// Total incidents: 1136
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,45 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-85B7AAC7",
+    "date": "2026-12-09T19:00:00+00:00",
+    "county": "Cork",
+    "location": "",
+    "description": "Garda\u00ed were on patrol in Cork's Kent station when teenager was fatally stabbed outside - Irish Examiner",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MRDEzTnc5bTU3Q3JRZDZTVGtxVnk3aDlka1FqWXNUYnRPQ1NRNHV6ODRBVjVCM3BvSVljUkxJUzZyanQ4bTZQb1RiV09qTEphRUFucGRsMFJHa3d6S1BuaWFMTQ?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-09T19:57:59.475619+00:00"
+  },
+  {
+    "id": "INC-EAE04C13",
+    "date": "2026-12-09T14:54:00+00:00",
+    "county": "Antrim",
+    "location": "Belfast city centre -",
+    "description": "Police arrest blood-covered knifeman as dog walker stabbed in Belfast city centre - Belfast Telegraph",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX094bE5HV2Z2WTVETXNxak1SWVdrVUI3WmlpbjRvMi1mU2RiS05HSWRqdzJXY25RMXFYTlQtUlduaGJ3Z0VXV3dBTzZBdDNmX3BGRTM3QXUxeTJHQ1JJZlVGdk5tVzVqQm9aOUhUUldoTFhVZnhwZEVUV3RRM2VRc3VMeExIbG80UjFWRVZ1dVZGS3NsUmdERFoxRjFEYkdzc1hYRFI1cWlSdi15SGVLd0Y0QVh2RFo4NFE5T0pKSXRsZDBXODNmRnBJTVNSUC1sNlVLVWV2MTBDZlh2OFhj?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-09T19:58:04.978041+00:00"
+  },
+  {
+    "id": "INC-4DAC40B5",
+    "date": "2026-12-08T17:38:29+00:00",
+    "county": "Galway",
+    "location": "Shop Street",
+    "description": "Three hospitalised after random assaults in Galway - RTE.ie",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ocFZGbElKZXBRd1pkVERQZGYtWThKcUtIeGhvSmlrWjdkZmJnTWREcENHVnRHN2ZKQllmNGk1RW13RjBySG1YUjNVWGpNdF9ydDkyN0lEM2NwUTh2dmZ2Tjk5ZjZmRG1kMDl1ZWVzWmZxVF95X1RNc2pYTQ?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-09T19:58:01.492327+00:00"
+  },
   {
     "id": "INC-50973245",
     "date": "2026-12-08T16:18:37+00:00",
