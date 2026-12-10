@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1136
+// Total incidents: 1139
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,32 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-191E47CD",
+    "date": "2026-12-10T07:04:15+00:00",
+    "county": "Unknown",
+    "location": "",
+    "description": "Garda\u00ed were on patrol in Kent station before fatal stabbing incident - echo live",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JdVhsZXlXSy1YSW1KcW9Hakt1Rzd3VWtiRVVSZkZNUEZFOUJNejc0ZWlCa0l2NjE0dkcwdmY3cHgxMVNTamlFZXdoaTdyblF4NHMwTXJjSkUyWENURGhzag?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-10T21:57:41.798019+00:00"
+  },
+  {
+    "id": "INC-9A77D6B1",
+    "date": "2026-12-10T06:00:00+00:00",
+    "county": "Cork",
+    "location": "",
+    "description": "Garda patrol was at Cork's Kent Station when teenager was fatally stabbed outside - Irish Examiner",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10V1hrT25ROWlNT3dUQlV5TDQwTWc2M0tZQllrZjNSU2xMUzBZeUNDRlRzX2dvQmVzSWtWMUxDVVNUX3pOTS0yUXFwNmFpVkVYdTIwUmw1d3pxamJYVmZPY1RZV3l5ZnBXbGw4cEt3?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-10T21:57:41.798815+00:00"
+  },
   {
     "id": "INC-85B7AAC7",
     "date": "2026-12-09T19:00:00+00:00",
@@ -22,6 +48,19 @@ export const mockIncidents = [
     },
     "status": "Media Reported",
     "addedAt": "2026-12-09T19:57:59.475619+00:00"
+  },
+  {
+    "id": "INC-60FF007E",
+    "date": "2026-12-09T16:46:00+00:00",
+    "county": "Galway",
+    "location": "",
+    "description": "Man charged over alleged knife attack and multiple assaults on strangers in Galway city centre - Irish Independent",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUXFWSk9vY1J5SFBpSjFvdkZmZGZpX0ZYem9KbVBRZlkwZnh2MUVRXzZXLWI2UVRqenVtd1NSSzRuYzNJWlE1cE0tQjlxczNEeVhKdS0waTNvUVQ0WGRvOUM5TE1vUmthYkRrU1pHY2EwNWsyYXN4VklycGZqTG5McDQwWGZWRmdXQjhmUzVJZTBlS1BSOWJmNWZwX0xrVEVJUHNQNzYyTzZtSFJyMzhtXzNobkxwWXowS1YxY3dvNFZXR0xrZnZROUxseGhvOGFNYzd0STlsT3hlWlQzN1Y2Z0NfN1ltZ3ZOWjhLZQ?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-10T21:57:33.610472+00:00"
   },
   {
     "id": "INC-EAE04C13",
