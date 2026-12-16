@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1139
+// Total incidents: 1140
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,19 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-BDA9E679",
+    "date": "2026-12-15T15:29:27+00:00",
+    "county": "Dublin",
+    "location": "",
+    "description": "Cashier at Dublin casino left with broken ankle after violent knife robbery - Sunday World",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUWdJSGRoMFJMeFBPNUgtLWlZQzZzUzFvSnM3Q2JzQ2x1ekpjeWM3MVEwMlU2bHFRUmQwaldRWEh5OTVkMGZWdGtETVNlazRlLWdPMW5wZkFnanVQbTNwckdKRmFYMnNuTGd3NGxUTk5JSXMtX1lUenpnQXJ2aWhjRnBzQTZPMW4zbUJNQVMtT0NLWko2NG9EWGxZM19vcndsZ0xSZFZVZnhocGdoaS1BalF4c3JGcDVEN0tBY0xlb0twMklP?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-16T16:41:59.353738+00:00"
+  },
   {
     "id": "INC-191E47CD",
     "date": "2026-12-10T07:04:15+00:00",
