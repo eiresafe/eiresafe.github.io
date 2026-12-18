@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1140
+// Total incidents: 1142
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,32 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-6E2B52CC",
+    "date": "2026-12-17T16:43:00+00:00",
+    "county": "Antrim",
+    "location": "",
+    "description": "\u2018I\u2019m going to take your eyeballs\u2019: Accused told cousin as he allegedly slashed face - Belfast Telegraph",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbmk3aW5ZOTBiZ1laX3dBUUkteTcxMmlsZHZBT0lSRTJ3TnpLQkhpQWZFQmwzZ2RxOUo5SWxMV1BvQTd5MGtZaVZ5T19lNHlodFZSRW5hX0NEejZ5T2w2UXEyNFpEVXNDZDhJS1NDLXJvY3VRTG9RZ2FwbTZsQTliNmdXdXBodFY0U2lORUJseGFHb1NuYlc2a0t0WVpXRTRUQy1IVURFakJTNzE2ZjdITmdMU3RvVjR4SHVmS0QyQ3Bzb3BleS1ZcGo0SEE3TVg0emtIQldmOGtMNml5NThfaDZiRWVqb1lQ?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-18T11:58:54.822791+00:00"
+  },
+  {
+    "id": "INC-30EA33ED",
+    "date": "2026-12-16T17:09:37+00:00",
+    "county": "Cork",
+    "location": "",
+    "description": "Cork man who waved knife and threatened to kill resident of Cobh house jailed - echo live",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tWnJmWThESDc2MGZNc0pZNGo2TDdCaDJxSUJHbXBUZjF3UmEzLTRZa2FBR0hEZzM1cU5vbkdMVzI0bkVjbURpRFZRRTBpVE56NjZFdHhaNERZclBacThKRw?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-18T11:58:53.044736+00:00"
+  },
   {
     "id": "INC-BDA9E679",
     "date": "2026-12-15T15:29:27+00:00",
