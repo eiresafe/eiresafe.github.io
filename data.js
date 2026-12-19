@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1142
+// Total incidents: 1143
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,19 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-DF360DBB",
+    "date": "2026-12-19T05:01:44+00:00",
+    "county": "Dublin",
+    "location": "",
+    "description": "\"I am dying, what should we do?\": Heartbreaking final words of Dublin office cleaner stabbed to death by teen - Irish Mirror",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00cFpwblMzcVlJNXJKN0lyMVQyUlVTMlVWTUgyMnh3VFJIRDZBa01lV09hZmF0Snk2V1RBbjVuNjFpTHRIQlVEZ2FjUnhuM1htUnN2UDFsOHl2dDA3ZXJnUkNCTm5yMDc0VGFiVjRIVEc5N2hITDdFT09fNFhOZkU?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-19T11:29:42.228109+00:00"
+  },
   {
     "id": "INC-6E2B52CC",
     "date": "2026-12-17T16:43:00+00:00",
