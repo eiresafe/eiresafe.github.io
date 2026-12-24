@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1143
+// Total incidents: 1144
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,19 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-D8D2630B",
+    "date": "2026-12-24T06:00:00+00:00",
+    "county": "Louth",
+    "location": "",
+    "description": "Louth man further remanded in custody over alleged stabbing - Irish Independent",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZGRVSy1PVUJJZUFzbDB6YVZleU5DNkhJVG5DVElodHJXeUtHZFN4cUpuMmNhMDB4NV9xTWw3TkZhdWV6dmMtek9XN19xaUo4Vy0xOVlMa0xzeHpXb3lFUGIzaktoS0tqRWNWd3FabU00czZyclpGZDNwZjlCYU1JallWQ3NoWUtPeGJ6RndLVEhuWDBvTjNWTjZwSThhZDhXb3EtaWNtZXhfYVo2aXl6S24wMzJZU3M?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-24T13:14:23.773717+00:00"
+  },
   {
     "id": "INC-DF360DBB",
     "date": "2026-12-19T05:01:44+00:00",
