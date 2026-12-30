@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1144
+// Total incidents: 1145
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,19 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-452563F6",
+    "date": "2026-12-29T20:00:00+00:00",
+    "county": "Limerick",
+    "location": "",
+    "description": "Limerick stabbing victim spends Christmas with family - Ireland Live News",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWZqblBsd2dmd2xuc192d01CeXFfbHpGaUtNX1lySEhGc0hzU1NGWFlQSDluaWtNTkZRNmliV1pSN3pLMUhWRkNET2xqeGJKQmFURGo3RnRwMzc1clp4MVBVcnRzUVktR3pFOGlaX1JfVzR6RE5jOHRwbGxuTzUzY0RfQlJmaTZKdXN4ZFE3Mjg4Ti04Ym5hbmRnUFd1UGVHOE9MWWNhdE9EZnVmSnI2d0pn?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2026-12-30T13:40:35.451452+00:00"
+  },
   {
     "id": "INC-D8D2630B",
     "date": "2026-12-24T06:00:00+00:00",
