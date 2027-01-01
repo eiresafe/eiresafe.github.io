@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1145
+// Total incidents: 1147
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,32 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-AA7FE0EB",
+    "date": "2027-01-01T12:52:00+00:00",
+    "county": "Antrim",
+    "location": "",
+    "description": "Suspect released unconditionally following manhunt and arrest after north Belfast stabbing - Belfast Telegraph",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSFduU2hPbmpzaTh2dVhKWjdHYUdtM2JiM3RvVzlydnpVNWxVWG12RTlFc2VkTHRJc2Y1dkN1SnZVTHFPdDZYbGZORERYcDdaZnplZElPMUhOTEpsdy1LR3h2d1gwZEdkTUlGR1Z6Y3p6SWViLWJtVUJxSnZlVTNPZjZaU0xjNmFOTXltV01wajluNHFKZ1ppX1l0c0pRZUFEUGRqdmN0SWxXc0tuelpoR05KSWpJTmRJVDRjQWRMcW5PN3otSkVVd3Z4Z3Vlc0hjLXllX2JGc0t3bDNaMlNpeG12RTNfcUQ3c3huMllpbzdORHBJUGJB?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2027-01-01T14:30:09.846918+00:00"
+  },
+  {
+    "id": "INC-E204FAE0",
+    "date": "2026-12-31T20:37:04+00:00",
+    "county": "Antrim",
+    "location": "",
+    "description": "North Belfast: Man arrested on suspicion of attempted murder following stabbing - BBC",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tV05RQWxDRm1Jc2JwSzdUbUotc0ZUY1l2TGNTX1NZWW1wRER5XzBuUzJvZ2c3RWc4U1Z5ZXBmWkkzdEhDNUVNWW1sYzRkVm9xVjJCcGZpeFJQMVE?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2027-01-01T14:30:09.846539+00:00"
+  },
   {
     "id": "INC-452563F6",
     "date": "2026-12-29T20:00:00+00:00",
