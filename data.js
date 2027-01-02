@@ -1,6 +1,6 @@
 // Irish Stabbings & Crime Tracker - Database of Confirmed/Reported Incidents
 // Automatically updated by GitHub Actions scraper bot.
-// Total incidents: 1147
+// Total incidents: 1151
 
 export const countiesList = [
   "Carlow", "Cavan", "Clare", "Cork", "Donegal", "Dublin", "Galway", "Kerry",
@@ -10,6 +10,45 @@ export const countiesList = [
 ];
 
 export const mockIncidents = [
+  {
+    "id": "INC-360178D9",
+    "date": "2027-01-02T12:34:18+00:00",
+    "county": "Antrim",
+    "location": "London -",
+    "description": "Man charged with murder after fatal daylight stabbing in London - Belfast Telegraph",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQS13cUotbWVRemo0M0JIX3VzdDdqb3FSVkhqOF9zd1FQTHBYcWJMbUUyRkN4NVFFeUhtcFZucDMxMEVUSGdBMFJnMkpsVlhTdEtvVXF1bllDN2h0RFA1YXMzYWg4TVhuUjFMRk45M2lVdGt0ZG5pU2F4RVF3T1h4UEJOalpnVU9DYnJNMVFpYU1maFM5cXZGcGNoVGRxVlFKeV9oald1aHVxSVhhb3h6bmRyeUJ0RGlIQkVvb2RNeG0?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2027-01-02T13:00:42.329392+00:00"
+  },
+  {
+    "id": "INC-DD2FE12D",
+    "date": "2027-01-02T10:35:33+00:00",
+    "county": "Antrim",
+    "location": "",
+    "description": "Second man arrested over Belfast 'stabbing incident' - BBC",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Qb3NvUnRDQmZoZ25pRFZRalh4cEZyS3paVHI1dXQtNGhkV2FyN0UyaHZCRUlpSmdKTG8wYldzRUU0STRZaExsbjRvMmNtZEtySVZYVVJFR29jR1k?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2027-01-02T13:01:04.233358+00:00"
+  },
+  {
+    "id": "INC-AF48B3CE",
+    "date": "2027-01-01T12:53:38+00:00",
+    "county": "Antrim",
+    "location": "",
+    "description": "Police investigating Belfast 'stabbing incident' - BBC",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tV05RQWxDRm1Jc2JwSzdUbUotc0ZUY1l2TGNTX1NZWW1wRER5XzBuUzJvZ2c3RWc4U1Z5ZXBmWkkzdEhDNUVNWW1sYzRkVm9xVjJCcGZpeFJQMVE?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2027-01-02T13:00:42.328939+00:00"
+  },
   {
     "id": "INC-AA7FE0EB",
     "date": "2027-01-01T12:52:00+00:00",
@@ -35,6 +74,19 @@ export const mockIncidents = [
     },
     "status": "Media Reported",
     "addedAt": "2027-01-01T14:30:09.846539+00:00"
+  },
+  {
+    "id": "INC-9D852997",
+    "date": "2026-12-31T15:38:00+00:00",
+    "county": "Antrim",
+    "location": "",
+    "description": "Suspect arrested over attempted murder following armed response manhunt as man stabbed in head during north Belfast incident - Belfast Telegraph",
+    "source": {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNUDBvYkMwS3lkb3dUZ3VQT2Z3aENqRVROaDBpMEZJVUVWbnFYbW96aHdMSnJfek1jcnprbUM0NU5iWGN1Mzdrd1UtUXFUZEk5ekRUV0plSV9kY3owYWI4c1JqZVI0aWk3VGQ2YkhvWUc3a2QxNGg1LTZteG5JdDcyT1A0YnYySGFubDFDWXpJZ3o4UUY5bDBGNDJId1Q3TWk1czVZaFJ3eERmR3B5MkEySlNQSkFSMFlIWHFSd1BKd0JmbmswRjhMUEYta19DZUVKbzEtVzc0VjhuTU01cU1Mem1SdVN6a3c1WEoyU2Q0cV93b0pSeWNBYnk4T2JMa0pFN0NnUzlzRDYzNFl4elFmWXpJdkVQT0NMVS00bDNwUGJhU205ZjdqNDVjMVJQTm9yX1Z2V3A2RUI?oc=5"
+    },
+    "status": "Media Reported",
+    "addedAt": "2027-01-02T13:01:04.236501+00:00"
   },
   {
     "id": "INC-452563F6",
